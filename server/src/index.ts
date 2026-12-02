@@ -20,7 +20,7 @@ async function bootstrap(): Promise<void> {
   await cleanupTempDirectory();
 
   const app = createApp();
-  const server = app.listen(env.PORT, () => {
+  const server = app.listen(env.PORT, "0.0.0.0", () => {
     logger.info(`Terra AI backend running on http://localhost:${env.PORT}`, {
       groqConfigured: env.isGroqConfigured,
       defaultModel: env.GROQ_MODEL,
