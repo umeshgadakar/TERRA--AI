@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { parse as parseCsvSync } from 'csv-parse/sync';
 import mammoth from 'mammoth';
+import type {} from 'multer';
 import { PDFParse } from 'pdf-parse';
 import { v4 as uuidv4 } from 'uuid';
 import * as XLSX from 'xlsx';

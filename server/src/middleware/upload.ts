@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import multer from 'multer';
+import type { Request } from 'express';
+import multer, { type FileFilterCallback } from 'multer';
 import { v4 as uuidv4 } from 'uuid';
 import { env } from '../config/env.js';
 import { ValidationError } from '../utils/errors.js';
@@ -37,11 +38,19 @@ export const ALLOWED_MIME_TYPES = new Set([
 ]);
 
 const storage = multer.diskStorage({
-  destination: (_req, _file, cb) => {
+  destination: (
+    _req: Request,
+    _file: Express.Multer.File,
+    cb: (error: Error | null, destination: string) => void
+  ) => {
     fs.mkdirSync(env.tempUploadDir, { recursive: true });
     cb(null, env.tempUploadDir);
   },
-  filename: (_req, file, cb) => {
+  filename: (
+    _req: Request,
+    file: Express.Multer.File,
+    cb: (error: Error | null, filename: string) => void
+  ) => {
     const ext = path.extname(file.originalname).toLowerCase();
     cb(null, `${uuidv4()}${ext}`);
   },
@@ -53,7 +62,11 @@ export const uploadMiddleware = multer({
     fileSize: env.maxFileSizeBytes,
     files: env.MAX_FILES_PER_MESSAGE,
   },
-  fileFilter: (_req, file, cb) => {
+  fileFilter: (
+    _req: Request,
+    file: Express.Multer.File,
+    cb: FileFilterCallback
+  ) => {
     const ext = path.extname(file.originalname).toLowerCase();
     if (!ALLOWED_EXTENSIONS.has(ext)) {
       cb(

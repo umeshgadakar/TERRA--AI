@@ -142,7 +142,10 @@ class GroqService {
     return this.client;
   }
 
-  private recordRateLimitHeaders(modelId: string, headers: Headers | undefined): void {
+  private recordRateLimitHeaders(
+    modelId: string,
+    headers: { get(name: string): string | null } | undefined
+  ): void {
     if (!headers) return;
     const tpmRaw = headers.get('x-ratelimit-limit-tokens');
     if (tpmRaw) {
