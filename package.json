@@ -1,0 +1,13 @@
+{
+  "name": "Terra AI",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium ChatGPT-like AI Assistant powered by Groq API",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix server run build && npm --prefix client run build",
+    "test:server": "npm --prefix server test"
+  }
+}
