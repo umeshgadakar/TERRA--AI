@@ -9,9 +9,9 @@ A full-stack AI chatbot powered by **Groq LPU inference**, with multi-file analy
 [![TypeScript](https://img.shields.io/badge/TypeScript-96.4%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Supabase](https://img.shields.io/badge/Database-Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
 
-**[🚀 Live Demo](https://terra-ai-agqz.vercel.app)** · **[🐞 Report a Bug](https://github.com/umeshgadakar/TERRA--AI/issues)** · **[💡 Request a Feature](https://github.com/umeshgadakar/TERRA--AI/issues)**
+  **[🐞 Report a Bug](https://github.com/umeshgadakar/TERRA--AI/issues)** · **[💡 Request a Feature](https://github.com/umeshgadakar/TERRA--AI/issues)**
 
-![Terra AI Screenshot](docs/screenshot.png)
+![Terra AI](docs/screenshot.png)
 
 ---
 
@@ -263,4 +263,4 @@ This project is licensed under the **MIT License**.
 
 ---
 
-⭐ If you found Terra AI useful, consider giving the repo a star!
+  ⭐ If you found Terra AI useful, consider giving the repo a star!
