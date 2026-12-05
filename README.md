@@ -4,7 +4,6 @@
 
 A full-stack AI chatbot powered by **Groq LPU inference**, with multi-file analysis, image understanding, voice input, and Hindi / Hinglish support.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=for-the-badge&logo=vercel)](https://terra-ai-agqz.vercel.app)
 [![Backend](https://img.shields.io/badge/Backend-Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)](#-deployment)
 [![TypeScript](https://img.shields.io/badge/TypeScript-96.4%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Supabase](https://img.shields.io/badge/Database-Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
