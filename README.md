@@ -11,7 +11,11 @@ A full-stack AI chatbot powered by **Groq LPU inference**, with multi-file analy
   **[🐞 Report a Bug](https://github.com/umeshgadakar/TERRA--AI/issues)** · **[💡 Request a Feature](https://github.com/umeshgadakar/TERRA--AI/issues)**
 
 <p align="center">
-  <img src="assets/terra-ai-preview.png" alt="Terra AI Chatbot Preview" width="850">
+  <img
+    src="https://raw.githubusercontent.com/umeshgadakar/TERRA--AI/main/assets/terra-ai-preview.png"
+    alt="Terra AI Chatbot Preview"
+    width="850"
+  />
 </p>
 
 ---
